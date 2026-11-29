@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        input{
+            display: block;
+            padding: 10px;
+            width: 570px;
+            margin-left: 10px;
+            margin-bottom: 20px;
+            
+            
+        }
+        label{
+            padding: 10px;
+            margin: 5px;
+           
+        
+        }
+     main{
+        display: flex;
+       
+        align-items: center;
+        box-shadow: 10px 10px 10px 10px #333;
+        width: 40%;
+        margin: 15px auto;
+        position: relative;
+        margin-top: 100px;
+     }
+     header{
+        padding: 15px;
+    
+     }
+     header div{
+        position: absolute;
+        right: 10px;
+        top: 10px;
+     }
+     #user{
+        width: 150px;
+        height: 150px;
+        background-color: green;
+        color: white;
+        font-size: xx-large;
+        margin: 5px auto;
+        text-align: center;
+        border-radius:50%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    
+     }
+     
+   
+     button{
+        display: block;
+        text-align: center;
+        width: 593px;
+        padding: 10px;
+    
+        color: white;
+        background-color: green;
+        margin: 15px auto;
+     }
+     footer{
+        display: flex;
+        background-color: lightgray;
+        width: 613px;
+        justify-content: space-between;
+        border-top: 1px solid #3333;
+        border-right: 1px solid lightgray;
+     }
+     #cancel{
+        display: block;
+        text-decoration: none;
+        padding: 10px;
+        width: 80px;
+        background-color: red;
+        color: white;
+        margin: 15px;
+        border-radius: 10px;
+        text-align: center;
+     }  
+    p{
+      margin: 20px;
+    }
+    
+    #pass{
+        color: black;}
+        #remember{
+            position: relative;
+            margin: 10px auto;
+            padding: 10px;
+        }
+        #check{
+            position: absolute;
+            right: 314px;
+            top: 13px;
+            accent-color: red   ;
+            
+            
+            
+        
+
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <form action="">
+
+             <header>
+            <div><i class="fa-solid fa-xmark"></i></div>
+        </header>
+        <section id="user">
+            <i class="fa-solid fa-user"></i>
+        </section>
+            
+            <section id="forms">   
+                <label for="">Username</label>
+            <input type="text" placeholder="Enter Username">
+            <label for="">Password</label>
+            <input type="password" name="" id="" placeholder="Enter Password">
+            <button>
+                Login
+            </button>
+            <section id="remember">
+                <div id="check"><input type="checkbox" name="" id=""></div>
+                 <label for="">Remember me</label>
+            </section>
+            
+            
+
+            </section>
+            
+            <footer>
+                
+                <a id="cancel">Cancel</a>
+                <p>  Forget <a id="pass" href="">password ?</a></p>
+            </footer>
+        </form>
+       
+
+    </main>
+
+
+</body>
+
+</html>
+        

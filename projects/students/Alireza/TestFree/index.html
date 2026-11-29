@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Max</title>
+    <link rel="shortcut icon" href="images/icons8-car-48.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+         body {
+    font-family: Vazirmatn, sans-serif;
+    }
+        *{
+            padding: 0; 
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header{
+            display: flex;
+            background-color: black;
+        }
+        h1{
+            color: white;
+          margin: auto;
+        }
+      
+       #adver a{
+        background-color: yellow;
+        color: black;
+        flex: 10%;
+        border-radius: 10px;
+        display: block;
+        width: 150px;
+        text-align: center;
+       
+       }        
+       header a{
+        color: white;
+        text-decoration: none;
+        padding: 15px;
+       }
+      #nav{
+        flex: 65%;
+        display: block;
+        text-align: center;
+        padding: 20px ;
+      
+      }
+      #adver{
+        padding: 10px;
+       
+       
+      }
+      #logo{
+        display: flex;
+        flex: 10%;
+      }
+      #hero{
+       background-image: url(images/kahl-orr-ZdLFPE0AZBU-unsplash.jpg);
+      
+       width: 100%;
+       background-size: cover;
+       height:120vh;
+       background-repeat: no-repeat;
+      }
+      #hero h2,h4{
+        color: rgb(1, 1, 1);
+        padding: 20px;
+        text-align: center;
+       
+      }
+      #hero a{
+        display: block;
+        padding: 15px;
+        width: 160px;
+        background-color: yellow;
+        color: black;
+        border-radius: 10px;
+        text-align: center;
+        margin: 20px auto;
+        text-decoration: none;
+      }
+      #spicial{
+        text-align: center;
+        padding: 10px;
+        
+      }
+      #cars{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+       gap: 10px;
+        padding: 10px;
+      }
+      #cars section{
+        width: 230px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        border: 1px solid #ddd ;
+        border-radius: 8px;
+        padding: 10px;
+        
+      }
+      #cars img{
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+      #cars a {
+        display: block;
+        width: 130px;
+        background-color: orange ;
+        color: black;
+        text-align:center ;
+        border-radius: 8px;
+        text-decoration: none;
+        padding: 10px;
+
+      }
+    #cars h4{
+        color: green;
+    }
+    #cars h3{
+        padding: 5px;
+    }
+    #cars p{
+        color: rgb(118, 117, 117);
+    }
+    #why{
+        text-align: center;
+        padding: 10px;
+        margin: 10px auto;
+    }
+    #explain{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+        gap: 20px;
+    }
+    #explain section{
+        display: flex;
+        flex-direction: column;
+        padding: 40px;
+        text-align: center;
+        align-items: center;
+        border: 1px solid lightgray;
+        border-radius: 10px;
+    }
+    #explain p{
+        color: gray;
+    }
+    #custum{
+        display: flex;
+        justify-content: center;
+       background-color: black;
+        padding: 20px;
+    }
+    #custum section{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+       margin: 20px auto;
+   
+    }
+    #custum p{
+        padding: 20px;
+        color: lightgray;
+    }
+    #custum h2{
+        color: orange;
+    }
+    #info{
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+        gap: 20px;
+        background-color: black;
+        border: 1px solid lightgray;
+    }
+    #info aside{
+        flex: 60%;
+    }
+    table{
+        text-align: center;
+        padding: 10px;
+        width: 100%;
+    }
+    table a{
+        display: block;
+        text-decoration: none;
+        color: lightgray;
+    }
+   
+    #info td,th{
+        padding: 10px;
+        color: lightgray;
+        text-align: center;
+        color: white;
+        text-align: center;
+    }
+    article{
+       justify-content: center;
+       margin: 10px auto;
+       text-align: center;
+
+    }
+    article a,p{
+        padding: 20px;
+        margin: 20px auto;
+        text-align: center;
+       
+        color: lightgray;
+    }
+    #infolog{
+        display: flex;
+        justify-content: center;
+    }
+    #infolog h2{
+        margin: 10px;
+        color: lightgrey;
+    }
+    footer{
+        text-align: center;
+        color: lightgray;
+        background-color: black;
+        padding: 10px ;
+    }
+    .Automax{
+        color: orange;
+    }
+    .max{
+        color: orange;
+    }
+    #info table{
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+    }
+   
+    </style>
+</head>
+
+<body>
+    <header>
+         <section id="adver">
+            <a href="">ثبت آگهی +</a>
+        </section>
+        <section id="nav">
+            <a href="#">خانه</a>
+            <a href="#">خودرو ها</a>
+            <a href="#">درباره ما</a>
+            <a href="#">تماس با ما</a>
+        </section>
+       
+        <section id="logo">
+            <h1>Auto <span class="max">Max</span></h1>
+            <img src="images/icons8-car-48Header.png" alt="">
+        </section>
+    </header>
+    <section id="hero">
+        <h2>بهترین خودرو را پیدا کنید</h2>
+        <h4>خرید و فروش خودروهای صفر و کارکرده با بهترین قیمت و شرایط</h4>
+       <a href=""><   مشاهده خودرو ها </a> 
+    </section>
+
+    <h2 id="spicial">خودرو های ویژه</h2>
+    <main id="cars">
+        <section><img src="images/andrew-pons-Os7C4iw2rDc-unsplash.jpg" alt="">
+            <h3>Jaguar</h3>
+            <p>2022</p>
+            <h4>85,000 $</h4><a href="">جزئیات</a>
+        </section>
+        <section><img src="images/campbell-3ZUsNJhi_Ik-unsplash.jpg" alt="">
+            <h3>Porsche Panamera</h3>
+            <p>2018</p>
+            <h4>65,000 $</h4><a href="">جزئیات</a>
+        </section>
+        <section><img src="images/hakon-sataoen-qyfco1nfMtg-unsplash (1).jpg" alt="">
+            <h3>Mercedes Benz SRC</h3>
+            <p>2024</p>
+            <h4>90,000 $ </h4><a href="">جزئیات</a>
+        </section>
+        <section><img src="images/kevin-bhagat-3cLpiv8h5so-unsplash.jpg" alt="">
+            <h3>Lamborghini Aventador</h3>
+            <p>2021</p>
+            <h4>180,000 $</h4><a href="">جزئیات</a>
+        </section>
+        <section><img src="images/tyler-clemmensen-c7Gay8ttJS0-unsplash.jpg" alt="">
+            <h3>Ford Mustang Shelby</h3>
+            <p>2018</p>
+            <h4>74,000 $</h4><a href="">جزئیات</a>
+        </section>
+        <section><img src="images/kahl-orr-ZdLFPE0AZBU-unsplash.jpg" alt="">
+            <h3>Porsche Boxter</h3>
+            <p>2023</p>
+            <h4>67,000 $</h4><a href="">جزئیات</a>
+        </section>
+    </main>
+    <h2 id="why">؟ Auto Max چرا</h2>
+    <section id="explain">
+        <section><img src="images/tick logo.png" alt="">
+            <h4>خرید مطمئن</h4>
+            <p>بررسی خودرو قبل از خرید</p>
+        </section>
+        <section><img src="images/tick logo.png" alt="">
+            <h4>بهترین قیمت</h4>
+            <p>مقایسه آسان قیمت خودرو ها</p>
+        </section>
+        <section><img src="images/tick logo.png" alt="">
+            <h4>تنوع خودرو</h4>
+            <p>صد ها خودروی داخلی و خارجی</p>
+        </section>
+    </section>
+    <section id="custum">
+        <section>
+            <h2>+15</h2>
+            <p>سال تجربه</p>
+        </section>
+        <section>
+            <h2>+850</h2>
+            <p>مشتری راضی</p>
+        </section>
+        <section>
+            <h2>+1200</h2>
+            <p>خودرو فروخته شده</p>
+        </section>
+    </section>
+    <section id="info">
+    <aside>
+        <table>
+            <thead>
+                <tr>
+                    <th>دسترسی سریع</th>
+                    <th>تماس با ما</th>
+                </tr>
+                <tr>
+                    <td><a href="">خانه</a></td>
+                    <td>021-12345678 <img src="images/icons8-phone-16.png" alt=""></td>
+                </tr>
+                <tr>
+                    <td><a href="">خودروها</a></td>
+                    <td>091212345678 <img src="images/icons8-whatsapp-16.png" alt=""></td>
+                </tr>
+                <tr>
+                    <td><a href="">درباره ما</a></td>
+                    <td>info@gmail.AutoMax.ir <img src="images/icons8-email-16.png" alt=""></td>
+                </tr>
+                <tr>
+                    <td><a href="">تماس با ما</a></td>
+                    <td>تهران-خ مطهری-پلاک 123 <img src="images/icons8-location-16.png" alt=""></td>
+                </tr>
+                <tr>
+                    <td><a href="">ثبت آگهی</a></td>
+                </tr>
+            </thead>
+
+ </table>
+    </aside>
+    <article>
+       <section id="infolog">
+        <h2>Auto <span class="max">Max</span></h2>
+        <img src="images/icons8-car-48Header.png" alt="">
+    </section> 
+       <p> بزرگترین مرجع خرید و فروش خودروهای صفر و کار کرده با ضمانت Auto Max</p>
+        
+      
+         <a href=""><img src="images/icons8-facebook-48.png" alt=""></a>
+        <a href=""><img src="images/icons8-instagram-48.png" alt=""></a>
+        <a href=""><img src="images/icons8-telegram-48.png" alt=""></a>
+        <a href=""><img src="images/icons8-whatsapp-48.png" alt=""></a>
+    </article>
+   </section>
+   <Footer>
+    تمامی حقوق محفوظ است <span class="Automax">Auto Max</span>
+   </Footer>
+</body>
+
+</html>

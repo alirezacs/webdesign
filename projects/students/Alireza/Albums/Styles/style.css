@@ -1,0 +1,74 @@
+body {
+    font-family: Tahoma, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.albums-section {
+    width: 30%;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.albums-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.albums-section li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #eef2f7;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.albums-section li:hover {
+    background: #d0e1fd;
+}
+
+.photos-section {
+    width: 70%;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+#photos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.photo-card {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    text-align: center;
+}
+
+.photo-card img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.photo-card p {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #333;
+}

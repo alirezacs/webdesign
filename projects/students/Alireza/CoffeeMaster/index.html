@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Site</title>
+    <link rel="shortcut icon" href="images/icons8-coffee-cup-32.png" type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        img {
+            width: 100%;
+        }
+
+        header {
+            display: flex;
+            background-color: black;
+        }
+
+        header h1 {
+            color: white;
+            flex: 10%;
+            margin: 30px 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+        }
+
+        nav {
+            flex: 70%;
+            text-align: center;
+            margin: auto;
+        }
+
+        #hero {
+            background-image: url(images/hero.jpg);
+            height: 100vh;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        main h2 {
+            color: white;
+            padding: 20px;
+
+        }
+
+        main a {
+            display: block;
+            color: black;
+            background-color: white;
+            text-decoration: none;
+            width: 150px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 20px;
+            border-radius: 30px;
+        }
+
+        #welcome {
+            padding: 200px 50px;
+
+        }
+
+        article {
+            display: flex;
+            text-align: center;
+            background-color: bisque;
+            color: rgb(177, 99, 5);
+        }
+
+        article img {
+            width: 50%;
+            padding: 10px;
+        }
+
+        article section {
+            flex: 25%;
+            padding: 10px;
+        }
+
+        #Special {
+            text-align: center;
+            padding: 10px;
+        }
+
+        #drinks {
+            display: flex;
+            padding: 10px;
+            gap: 10px;
+
+        }
+
+        #drinks section {
+            flex: 25%;
+
+            position: relative;
+
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+
+
+        }
+
+        #drinks img {
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        #drinks h2 {
+            padding: 15px;
+            text-align: center;
+        }
+
+        #drinks h3 {
+            padding-top: 20px;
+        }
+
+        .order {
+            position: absolute;
+            right: 5px;
+            bottom: 5px;
+            background-color: rgb(51, 28, 1);
+            color: white;
+            width: 100px;
+            padding: 10px;
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50%;
+
+        }
+
+        #deserts {
+            text-align: center;
+            padding: 10px;
+
+        }
+
+        #sweets {
+            display: flex;
+            gap: 10px;
+        }
+
+        #sweets section {
+            flex: 25%;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        #sweets img {
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        #sweets h2 {
+            padding: 15px;
+            text-align: center;
+        }
+
+        #sweets h3 {
+            padding-top: 20px;
+        }
+
+        .now {
+            position: absolute;
+            right: 5px;
+            bottom: 5px;
+            background-color: rgb(51, 28, 1);
+            color: white;
+            width: 100px;
+            padding: 10px;
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50%;
+        }
+
+        #hands {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 30px;
+            background-color: antiquewhite;
+        }
+
+        #hands img {
+            max-width: 35%;
+            height: 60vh;
+            object-fit: cover;
+        }
+
+        .hand-text {
+            text-align: center;
+
+        }
+
+        .hand-text a {
+            display: block;
+            width: 200px;
+            background-color: rgb(49, 27, 1);
+            color: white;
+            text-align: center;
+            border-radius: 20px;
+            padding: 15px;
+            text-decoration: none;
+            margin: 20px auto;
+        }
+        #hands a:hover{
+            opacity: .6;
+        }
+
+        #off {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .off-text {
+            text-align: center;
+            padding: 10px;
+        }
+
+        #off img {
+            max-width: 35%;
+            object-fit: cover;
+            height: 40vh;
+
+        }
+
+        #off a {
+            display: block;
+            width: 200px;
+            background-color: rgb(49, 27, 1);
+            color: white;
+            text-align: center;
+            border-radius: 20px;
+            padding: 15px;
+            text-decoration: none;
+            margin: 20px auto;
+        }
+        #off a:hover{
+            opacity: .6;
+        }
+
+        #join {
+            text-align: center;
+            background-color: rgb(49, 27, 1);
+            color: white;
+            padding: 10px;
+        }
+
+        footer {
+            display: flex;
+            background-color: rgb(49, 27, 1);
+            color: white;
+            padding: 40px 60px;
+
+        }
+
+        footer table {
+            width: 100%;
+            border-collapse: collapse;
+            padding-left: 60px;
+            margin-left: 300px;
+        }
+
+        footer table th,
+        td {
+            text-align: left;
+            padding: 8px 40px 8px 0;
+        }
+
+        footer table th {
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding-bottom: 15px;
+        }
+
+        footer h1 {
+
+            margin: auto;
+            font-size: 80px;
+            padding-right: 20px;
+        }
+
+        #hero a:hover {
+            
+            color: white;
+            background-color: rgb(67, 37, 1);
+        }
+        #drinks a:hover{
+           
+             color: rgb(54, 30, 2);
+            background-color: rgb(233, 181, 117);
+        }
+        #sweets a:hover{
+              color: rgb(54, 30, 2);
+            background-color: rgb(233, 181, 117);
+        }
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <section>
+            <h1>COFFEE</h1>
+        </section>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Coffee</a>
+            <a href="">Bakery</a>
+            <a href="">Shop</a>
+            <a href="">About</a>
+            <a href="">Login</a>
+        </nav>
+        <section id="search">
+            <a href=""><img src="images/icons8-search-100 (1).png" alt=""></a>
+        </section>
+    </header>
+    <main id="hero">
+        <section id="welcome">
+            <h2>welcome !</h2>
+            <h2> We serve the richest coffee in the City!</h2>
+            <a href="">Order now</a>
+        </section>
+
+    </main>
+    <article>
+        <section>
+            <img src="images/icons8-coffee-100.png" alt="">
+            <h3>Hot Coffee</h3>
+            </img>
+        </section>
+        <section>
+            <img src="images/icons8-iced-coffee-100.png" alt="">
+            <h3>Cold Coffee</h3>
+            </img>
+        </section>
+        <section>
+            <img src="images/icons8-coffee-to-go-100.png" alt="">
+            <h3>Cups of Coffee</h3>
+            </img>
+        </section>
+        <section>
+            <img src="images/icons8-dessert-100.png" alt="">
+            <h3>Desserts</h3>
+            </img>
+        </section>
+    </article>
+    <h1 id="Special">Our Special Coffee</h1>
+    <section id="drinks">
+        <section><img src="images/lungoCaffee.jpg" alt="">
+            <h2>Lungo Coffee</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="order">Order now</a>
+        </section>
+
+        <section><img src="images/balgonaCoffee.jpg" alt="">
+            <h2>Dalgona Coffee</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3> <a href="" class="order">Order now</a>
+        </section>
+
+        <section><img src="images/icedCoffee.webp" alt="">
+            <h2>Ice Coffee</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="order">Order now</a>
+        </section>
+        <section><img src="images/filtercoffee.webp" alt="">
+            <h2>Espresso</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="order">Order now</a>
+        </section>
+    </section>
+    <h1 id="deserts">Our Special Desserts</h1>
+
+
+    <section id="sweets">
+        <section><img src="images/gulabJamun.jpg" alt="">
+            <h2>Gulab Jamun</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="now">Order now</a>
+        </section>
+        <section><img src="images/chocolateTiramisu.jpg" alt="">
+            <h2>Chocolate Tiramisu</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="now">Order now</a>
+        </section>
+        <section><img src="images/Churros.jpg" alt="">
+            <h2>Churros
+            </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="now">Order now</a>
+        </section>
+        <section><img src="images/australianLamingtons.jpg" alt="">
+            <h2>Australian Laming</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam sequi necessitatibus</p>
+            <h3>200$</h3><a href="" class="now">Order now</a>
+        </section>
+    </section>
+    <section id="hands">
+        <img src="images/handseithcoffee.png" alt="">
+        <section class="hand-text">
+            <h1>Check out our best coffee beans</h1>
+            <a href="">Explore our products</a>
+        </section>
+
+        <img src="images/coffee.png" alt="">
+    </section>
+    <section id="join">
+        <h1>Join in and get 15% Off</h1>
+    </section>
+    <section id="off">
+        <img src="images/boffeeBeans.png" alt="">
+        <section class="off-text">
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus rem laudantium </p>
+            <a href="">Subscribe</a>
+        </section>
+        <img src="images/boffeeBeans.png" alt="">
+    </section>
+    <footer>
+
+        <h1>COFFEE</h1>
+        <table>
+            <tr>
+                <thead>
+                    <th>Company</th>
+                    <th>Resources</th>
+                    <th>Product</th>
+                </thead>
+            <tr>
+                <td>About us</td>
+                <td>Blog</td>
+                <td>Pricing</td>
+            </tr>
+            <tr>
+                <td>Careers</td>
+                <td>Help center</td>
+                <td>Enter Price</td>
+            </tr>
+
+            <tr>
+                <td>Press kit</td>
+                <td>UX Resources</td>
+                <td>Press kit</td>
+            </tr>
+        </table>
+
+    </footer>
+</body>
+
+</html>

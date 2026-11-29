@@ -465,17 +465,31 @@ let users = ["Alireza", "Mamareza", "Parsa", "Alireza", "Parsa", "Elyana", "Arez
 // plan.order();
 
 /* Polymorphism */
-class Calculate{
-    sum(first, second){
-        console.log(first, second);
-    }
+// class Calculate{
+//     sum(first, second){
+//         console.log(first, second);
+//     }
 
-    sum(first, second, third){
-        console.log(first + second + third);
-    }
+//     sum(first, second, third){
+//         console.log(first + second + third);
+//     }
+// }
+
+// let calc = new Calculate();
+
+
+// calc.sum(10, 20);
+
+/* Math */
+// console.log(Math.PI);
+
+/* Axios */
+const getUsers = async () => {
+    const result = await axios.post('https://jsonplaceholder.typicode.com/posts', {
+        title: "New Post",
+        body: "New Post Body",
+        userId: 1
+    });
+    console.log(result);
 }
-
-let calc = new Calculate();
-
-
-calc.sum(10, 20);
+getUsers();

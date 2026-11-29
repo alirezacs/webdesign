@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <div>
+            <h1>Task Manager</h1>
+            <p>Organize your work and stay productive.</p>
+        </div>
+        <button class="btn-primary" id="createModalBtn">
+            + Add Task
+        </button>
+    </header>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>Total Tasks</span>
+            <h2 id="totalTasks">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>Pending</span>
+            <h2 id="pendingTasks">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>In Progress</span>
+            <h2 id="progressTasks">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>Completed</span>
+            <h2 id="completedTasks">0</h2>
+        </div>
+    </section>
+
+    <section class="toolbar">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search tasks..."
+        >
+
+        <select id="statusFilter">
+            <option value="">All Statuses</option>
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Completed">Completed</option>
+        </select>
+
+        <select id="priorityFilter">
+            <option value="">All Priorities</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+    </section>
+
+    <section class="task-section">
+        <h2>My Tasks</h2>
+
+        <div class="task-grid" id="taskList">
+            <!-- Tasks rendered here -->
+        </div>
+    </section>
+
+</div>
+
+<!-- Add/Edit Modal -->
+<div class="modal" id="createTaskModal">
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h2 id="modalTitle">Add New Task</h2>
+            <button class="close-btn" id="createModalClose">×</button>
+        </div>
+
+        <form id="createTaskForm">
+
+            <input type="hidden" id="taskId">
+
+            <label>Title</label>
+            <input
+                type="text"
+                id="createTitle"
+                placeholder="Enter task title"
+                required
+            >
+
+            <label>Description</label>
+            <textarea
+                id="createDescription"
+                placeholder="Enter task description"
+                rows="4"
+            ></textarea>
+
+            <label>Priority</label>
+            <select id="createPriority" required>
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <label>Status</label>
+            <select id="createStatus" required>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <div class="modal-actions">
+                <button type="button" class="btn-secondary"
+                    id="createCancelBtn">
+                    Cancel
+                </button>
+                <button type="submit" class="btn-primary">
+                    Save Task
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.21.1/axios.js" integrity="sha512-qPnrJ5rk/2kGUxG479UCkR577qsI0OW6ZJyIdP32KAoRqs8WhHz3kxOmOPyl+y+oIxnRk8BMtMH0VBdVcKXClw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="./js/script.js"></script>
+</body>
+</html>

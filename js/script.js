@@ -484,12 +484,14 @@ let users = ["Alireza", "Mamareza", "Parsa", "Alireza", "Parsa", "Elyana", "Arez
 // console.log(Math.PI);
 
 /* Axios */
-const getUsers = async () => {
-    const result = await axios.post('https://jsonplaceholder.typicode.com/posts', {
-        title: "New Post",
-        body: "New Post Body",
-        userId: 1
-    });
-    console.log(result);
-}
-getUsers();
+// const getUsers = async () => {
+//     const result = await axios.post('https://jsonplaceholder.typicode.com/posts', {
+//         title: "New Post",
+//         body: "New Post Body",
+//         userId: 1
+//     });
+//     console.log(result);
+// }
+// getUsers();
+
+console.log(window.location.pathname);

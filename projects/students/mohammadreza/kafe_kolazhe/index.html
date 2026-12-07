@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100e">
+  <title>کافه کلاژه | منوی آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">K</span><span>کافه <b>کلاژه</b><small>KAFE KOLAZHE</small></span></a>
+    <a class="cart-shortcut" href="#cart">سبد خرید <span id="cartCount">۰</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">A MOMENT OF TASTE</span>
+        <h1>طعم لحظه‌های<br><em>خاص</em></h1>
+        <p>به کافه کلاژه خوش آمدید؛ انتخابی از طعم‌های دوست‌داشتنی.</p>
+        <a href="#menu" class="gold-button">مشاهده منو</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="قهوه تازه"></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <span class="eyebrow">OUR MENU</span>
+        <h2>منوی کافه</h2>
+        <p>انتخاب کن، سفارش بده و از لحظه‌ات لذت ببر.</p>
+      </div>
+      <nav class="categories" id="categories" aria-label="دسته‌بندی منو"></nav>
+      <div class="product-grid" id="products"></div>
+    </section>
+
+    <section class="cart-section" id="cart">
+      <div class="section-heading compact">
+        <span class="eyebrow">YOUR SELECTION</span>
+        <h2>سبد سفارش</h2>
+      </div>
+      <div id="cartItems" class="cart-items"><p class="empty">هنوز محصولی انتخاب نکرده‌اید.</p></div>
+      <div class="cart-total"><span>مبلغ قابل پرداخت</span><strong id="cartTotal">۰ تومان</strong></div>
+      <form id="orderForm" class="order-form">
+        <label>نام شما<input id="customerName" type="text" placeholder="نام خود را وارد کنید" maxlength="50" required></label>
+        <label>شماره میز <input id="tableNumber" type="text" placeholder="مثلاً ۵" maxlength="10"></label>
+        <label>توضیحات سفارش <textarea id="orderNote" rows="2" placeholder="مثلاً بدون شکر (اختیاری)" maxlength="300"></textarea></label>
+        <button class="gold-button submit-order" type="submit" id="submitOrder">ثبت سفارش</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><span>کافه کلاژه</span><small>لحظه‌ای برای طعم خوب</small></footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

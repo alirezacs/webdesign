@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت کلینیک | داشبورد</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2 class="logo">✚ کلینیک من</h2>
+    <nav>
+      <a class="active" href="index.html">▦ داشبورد</a>
+      <a href="doctors.html">♙ پزشکان</a>
+      <a href="patients.html">♧ بیماران</a>
+      <a href="appointments.html">▣ نوبت‌دهی</a>
+    </nav>
+    <div class="sidebar-footer">سیستم مدیریت کلینیک</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>داشبورد مدیریتی</h1>
+        <p>به پنل مدیریت کلینیک خوش آمدید</p>
+      </div>
+      <div class="admin">مدیر سیستم 👤</div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>👨‍⚕️ تعداد پزشکان</span>
+        <h2 id="doctorCount">0</h2>
+        <small>پزشکان ثبت‌شده</small>
+      </div>
+      <div class="stat-card">
+        <span>🧑 تعداد بیماران</span>
+        <h2 id="patientCount">0</h2>
+        <small>بیماران ثبت‌شده</small>
+      </div>
+      <div class="stat-card">
+        <span>📅 کل نوبت‌ها</span>
+        <h2 id="appointmentCount">0</h2>
+        <small>تمام نوبت‌ها</small>
+      </div>
+      <div class="stat-card">
+        <span>⏳ نوبت‌های در انتظار</span>
+        <h2 id="pendingCount">0</h2>
+        <small>نیازمند بررسی</small>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>آخرین نوبت‌ها</h2>
+        <a class="btn btn-primary" href="appointments.html">مدیریت نوبت‌ها</a>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>بیمار</th>
+              <th>پزشک</th>
+              <th>تاریخ</th>
+              <th>ساعت</th>
+              <th>وضعیت</th>
+            </tr>
+          </thead>
+          <tbody id="recentAppointments">
+            <tr><td colspan="5">در حال دریافت اطلاعات...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

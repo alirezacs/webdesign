@@ -1,0 +1,82 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "دکتر محمد احمدی",
+      "specialty": "قلب و عروق",
+      "phone": "09121234567",
+      "experience": 12
+    },
+    {
+      "id": "2",
+      "name": "دکتر سارا رضایی",
+      "specialty": "پوست و مو",
+      "phone": "09129876543",
+      "experience": 8
+    },
+    {
+      "id": "3",
+      "name": "دکتر علی کریمی",
+      "specialty": "داخلی",
+      "phone": "09121112233",
+      "experience": 10
+    },
+    {
+      "name": "xjxfgh",
+      "specialty": "dfghfgh",
+      "phone": "09123456789",
+      "experience": 22,
+      "id": "COxMB4E"
+    }
+  ],
+  "patients": [
+    {
+      "id": "1",
+      "name": "علی محمدی",
+      "phone": "09123456789",
+      "age": 28,
+      "gender": "مرد"
+    },
+    {
+      "id": "2",
+      "name": "مریم حسینی",
+      "phone": "09129876541",
+      "age": 35,
+      "gender": "زن"
+    },
+    {
+      "name": "ldfgk",
+      "phone": "09123456789",
+      "age": 17,
+      "gender": "مرد",
+      "id": "F6z35B2"
+    },
+    {
+      "name": "پارسا",
+      "phone": "09013654789",
+      "age": 18,
+      "gender": "مرد",
+      "id": "wVFceQk"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "patientId": "1",
+      "doctorId": "1",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "status": "تأیید شده",
+      "description": "معاینه اولیه"
+    },
+    {
+      "patientId": "wVFceQk",
+      "doctorId": "2",
+      "date": "275760-09-09",
+      "time": "02:31",
+      "status": "در انتظار",
+      "description": "",
+      "id": "mO_I-Bo"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدیریت نوبت‌ها</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2 class="logo">✚ کلینیک من</h2>
+    <nav>
+      <a href="index.html">▦ داشبورد</a>
+      <a href="doctors.html">♙ پزشکان</a>
+      <a href="patients.html">♧ بیماران</a>
+      <a class="active" href="appointments.html">▣ نوبت‌دهی</a>
+    </nav>
+    <div class="sidebar-footer">سیستم مدیریت کلینیک</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>مدیریت نوبت‌ها</h1>
+        <p>ثبت و پیگیری نوبت بیماران</p>
+      </div>
+    </header>
+
+    <section class="form-card">
+      <h2>ثبت نوبت جدید</h2>
+      <form id="appointmentForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>انتخاب بیمار</label>
+            <select id="patientId" required>
+              <option value="">انتخاب بیمار</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>انتخاب پزشک</label>
+            <select id="doctorId" required>
+              <option value="">انتخاب پزشک</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>تاریخ نوبت</label>
+            <input id="date" type="date" required>
+          </div>
+
+          <div class="form-group">
+            <label>ساعت نوبت</label>
+            <input id="time" type="time" required>
+          </div>
+
+          <div class="form-group full">
+            <label>توضیحات</label>
+            <textarea id="description" placeholder="توضیحات مربوط به نوبت..."></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">ثبت نوبت</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>لیست نوبت‌ها</h2>
+        <input class="search-box" id="search" placeholder="جستجوی بیمار یا پزشک...">
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>بیمار</th>
+              <th>پزشک</th>
+              <th>تاریخ</th>
+              <th>ساعت</th>
+              <th>وضعیت</th>
+              <th>عملیات</th>
+            </tr>
+          </thead>
+          <tbody id="appointmentList"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/appointments.js"></script>
+</body>
+</html>

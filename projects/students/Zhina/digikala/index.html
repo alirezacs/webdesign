@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دیجی کالا | فروشگاه اینترنتی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="header-top">
+        <h1 class="logo">digikala</h1>
+
+        <input type="text" id="search" placeholder="جستجو در محصولات دیجی‌کالا">
+
+        <div class="header-buttons">
+            <button id="loginBtn">ورود | ثبت نام</button>
+            <button id="cartBtn">🛒 سبد خرید <span id="cartCount">۰</span></button>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#">☰ دسته‌بندی کالاها</a>
+        <a href="#" data-category="موبایل">موبایل</a>
+        <a href="#" data-category="لپ تاپ">لپ تاپ</a>
+        <a href="#" data-category="دیجیتال">کالای دیجیتال</a>
+        <a href="#" data-category="خانه">خانه و آشپزخانه</a>
+        <a href="#" data-category="پوشاک">مد و پوشاک</a>
+        <a href="#" data-category="زیبایی">زیبایی و سلامت</a>
+        <a href="#" data-category="ورزشی">ورزش و سفر</a>
+    </nav>
+</header>
+
+<section class="categories">
+    <div class="category">
+        <img src="images/tzhpzdgQKYzjxM1tqnL8y0-gsL-AXMGdo38qrCwpEEQ8BBpu94eeG7ZMKT1RHq9nH2ocHsFVmT_piWNtXKjms6JYeqOrHG51upwmLgm9zotpsqelt1iv8-sl6o-5hjKPTzf48Wlqw9xVQx28cxc9GqaRHgupRFOTZBrWg19We5fZwD3C0G2yNr44WEgdfFtK.jpg" alt="موبایل">
+        <p>موبایل</p>
+    </div>
+
+    <div class="category">
+        <img src="images/9ZKLNeC-n1RAVIU2uJbf5MNMzkR3Jedu6CNxSpfVQ2g29WBc0zDQNjKriviQyg63rfHkeLqmgZPF108JS8JXKI4DnEEHSgoxLEjRopgbhc3SgS1O37sGCtXmS-PDQO1OoCYnOMiNtAjIps5fB_feFJLKGIUzACN-BI58_Onj-qwjCl2oZ0gve_yCHJaapXZ-.jpg" alt="لپ تاپ">
+        <p>لپ تاپ</p>
+    </div>
+
+    <div class="category">
+        <img src="images/ecinr-pe65eQHzW-t-tK640rtRNAEoUsXOmpO0I82oQfkkRjR8tQ7uPkxn4knnso38fUCeAOuXyyOX5I4nTmR03SgLv9FmCEEIYkY276XCueXFj-ia3o1saki0zoM48eqJZHppfHVBfvNbjTJMkqDXQ1jKnKIMIqnC77u3ATosmDUHzthZQRrJP8GYcj-IQ3.jpg" alt="هدفون">
+        <p>هدفون</p>
+    </div>
+
+    <div class="category">
+        <img src="images/BiePj6fh6zWj03yUfW3srIwgHXC52glCwG_1MsIuSl2n4MUs5qXkVxIV-yfkopyhls5K_TekUqiU9L7vBD1lkz2p1fPjr4GHL4KHgMOeu_Cp0_wnuwmhRmSCHSAzLY_CdsAXTzHvf2EDGd9-Q7LYcgtPAcBbzf5THwi0WN6WlBY2hV1yx-smiU7xP73mwU2p.jpg" alt="ساعت">
+        <p>ساعت</p>
+    </div>
+
+    <div class="category">
+        <img src="images/CeWNuJvCQ-zy2KhFBvCrBE4QyhhD8MgZhzuNKEyaEp4DlijM0lG3-x4F4a3TNmuA5EQN1h8OGqFAgIEe-6dsp6UwnpjAYdVs8yjQvAuD0XGFQ8XrGYDWUTZ6_4CNDv-bLR4vyDxjDg-ilq00ZGicbsxSm5N7QcRIhqEkVBy82cdKQQsyE-9tMJ3gVXoAFsfT.jpg" alt="کفش">
+        <p>کفش</p>
+    </div>
+
+    <div class="category">
+        <img src="images/k8pC29z8D_xclY2VjEZ67LKpQX0CfZYf2WNGv8W52Zndxq457Wsct0N0xTHs78Bj7dA711BigDkkdEM9OJ5bQ7rnsbqUB2iW7EMvK1rPTfKZR52J7rRZnMKc3LIfBR7oszGJRUzXC0CdAKODaZE9ZRB2ze0w1rAaePVPbYH5ointQbDxCJB9jybNP4k0PTw4.jpg" alt="عطر">
+        <p>عطر و ادکلن</p>
+    </div>
+</section>
+
+<section class="banner">
+    <div>
+        <h2>شگفت‌انگیزهای دیجی‌کالا</h2>
+        <p>فرصت خرید با تخفیف‌های ویژه را از دست نده!</p>
+        <button onclick="document.getElementById('products').scrollIntoView()">
+            مشاهده محصولات
+        </button>
+    </div>
+</section>
+
+<section class="amazing">
+    <h2>🔥 پیشنهادهای شگفت‌انگیز</h2>
+    <div class="product-list" id="amazingProducts"></div>
+</section>
+
+<section class="products-section" id="products">
+    <h2>محصولات پیشنهادی</h2>
+
+    <div class="filters">
+        <button class="filter active" data-category="همه">همه محصولات</button>
+        <button class="filter" data-category="موبایل">موبایل</button>
+        <button class="filter" data-category="دیجیتال">دیجیتال</button>
+        <button class="filter" data-category="لپ تاپ">لپ تاپ</button>
+        <button class="filter" data-category="خانه">خانه</button>
+        <button class="filter" data-category="پوشاک">پوشاک</button>
+        <button class="filter" data-category="زیبایی">زیبایی</button>
+        <button class="filter" data-category="ورزشی">ورزشی</button>
+    </div>
+
+    <div class="product-list" id="productList"></div>
+</section>
+
+<footer>
+    <h2>digikala</h2>
+    <p>خرید آسان و مطمئن از فروشگاه اینترنتی دیجی‌کالا</p>
+    <p>تمامی حقوق این سایت محفوظ است.</p>
+</footer>
+
+<!-- پنجره ورود و ثبت نام -->
+
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <span class="close" id="closeLogin">&times;</span>
+
+        <h2 class="logo">digikala</h2>
+
+        <div id="loginForm">
+            <h3>ورود به حساب کاربری</h3>
+            <p>شماره موبایل یا ایمیل خود را وارد کنید</p>
+
+            <input type="text" id="loginPhone" placeholder="شماره موبایل یا ایمیل">
+            <input type="password" id="loginPassword" placeholder="رمز عبور">
+
+            <button id="submitLogin">ورود</button>
+
+            <p>حساب کاربری ندارید؟</p>
+            <a href="#" id="showRegister">ثبت نام کنید</a>
+        </div>
+
+        <div id="registerForm" class="hidden">
+            <h3>ساخت حساب کاربری</h3>
+
+            <input type="text" id="registerName" placeholder="نام و نام خانوادگی">
+            <input type="text" id="registerPhone" placeholder="شماره موبایل">
+            <input type="password" id="registerPassword" placeholder="رمز عبور">
+
+            <button id="submitRegister">ثبت نام</button>
+
+            <p>قبلاً ثبت نام کرده‌اید؟</p>
+            <a href="#" id="showLogin">ورود به حساب</a>
+        </div>
+    </div>
+</div>
+
+<!-- پنجره سبد خرید -->
+
+<div class="modal" id="cartModal">
+    <div class="modal-content cart-content">
+        <span class="close" id="closeCart">&times;</span>
+
+        <h2>🛒 سبد خرید شما</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            <p>مبلغ کل: <span id="totalPrice">۰</span> تومان</p>
+            <p>تخفیف: <span id="discountPrice">۰</span> تومان</p>
+            <h3>مبلغ پرداختی: <span id="finalPrice">۰</span> تومان</h3>
+            <button id="checkoutBtn">ثبت سفارش</button>
+        </div>
+    </div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>

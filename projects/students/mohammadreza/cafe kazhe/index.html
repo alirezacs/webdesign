@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>KAZHE | کافه کاژه</title>
+
+  <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#" class="logo">KAZHE<span>.</span></a>
+  <button class="cart-button" onclick="toggleCart()">
+    سبد خرید 🛒
+    <span id="cartCount">0</span>
+  </button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="subtitle">WELCOME TO KAZHE</span>
+    <h1>طعم لحظه‌های<br><span>خاص</span></h1>
+    <p>یک فنجان آرامش، یک تجربه متفاوت</p>
+    <a href="#menu" class="hero-btn">مشاهده منو</a>
+  </div>
+</section>
+
+<main id="menu" class="menu-section">
+
+  <div class="section-title">
+    <span>OUR MENU</span>
+    <h2>منوی کافه</h2>
+    <p>انتخاب کن و از طعمش لذت ببر</p>
+  </div>
+
+  <div class="categories" id="categories">
+    <button class="category active"
+      onclick="filterProducts('all',this)">
+      همه
+    </button>
+
+    <button class="category"
+      onclick="filterProducts('coffee',this)">
+      قهوه
+    </button>
+
+    <button class="category"
+      onclick="filterProducts('cold',this)">
+      نوشیدنی سرد
+    </button>
+
+    <button class="category"
+      onclick="filterProducts('cake',this)">
+      کیک و دسر
+    </button>
+  </div>
+
+  <div class="products" id="products">
+    <p class="loading">در حال دریافت منو...</p>
+  </div>
+
+</main>
+
+<!-- Shopping Cart -->
+
+<div class="cart-overlay" id="cartOverlay"
+  onclick="toggleCart()"></div>
+
+<aside class="cart-panel" id="cartPanel">
+
+  <div class="cart-header">
+    <h2>سبد خرید</h2>
+    <button onclick="toggleCart()">✕</button>
+  </div>
+
+  <div id="cartItems" class="cart-items">
+    سبد خرید خالی است
+  </div>
+
+  <div class="cart-footer">
+    <div class="total">
+      <span>مبلغ کل:</span>
+      <strong id="cartTotal">0 تومان</strong>
+    </div>
+
+    <input
+      type="text"
+      id="customerName"
+      placeholder="نام شما"
+    >
+
+    <input
+      type="text"
+      id="tableNumber"
+      placeholder="شماره میز (اختیاری)"
+    >
+
+    <button class="submit-order" onclick="submitOrder()">
+      ثبت سفارش
+    </button>
+  </div>
+
+</aside>
+
+<footer>
+  <h2>KAZHE<span>.</span></h2>
+  <p>یک تجربه متفاوت از قهوه</p>
+  <small>© 2026 KAZHE Cafe</small>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>

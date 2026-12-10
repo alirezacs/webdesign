@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>KAZHE Admin</title>
+
+  <link rel="stylesheet" href="style/style.css">
+
+  <style>
+    body {
+      background: #f4eee7;
+    }
+
+    .admin-container {
+      max-width: 1150px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .admin-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .admin-heading h1 {
+      font-size: 27px;
+    }
+
+    .admin-box {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      margin-bottom: 30px;
+      box-shadow: 0 5px 20px #0000000c;
+    }
+
+    .admin-form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .admin-form input,
+    .admin-form select {
+      padding: 13px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      min-width: 0;
+      background: white;
+    }
+
+    .admin-form button {
+      background: #30231e;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 13px;
+    }
+
+    .order-card {
+      background: #fffaf4;
+      border: 1px solid #e8d8c8;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 15px 0;
+      animation: fadeUp .4s ease;
+    }
+
+    .order-card h3 {
+      color: #674333;
+      margin-bottom: 10px;
+    }
+
+    .order-card p {
+      margin: 8px 0;
+    }
+
+    .order-card button {
+      border: none;
+      padding: 9px 15px;
+      border-radius: 8px;
+      margin: 8px 5px 0 0;
+      background: #674333;
+      color: white;
+    }
+
+    .order-card button:last-child {
+      background: #9c493a;
+    }
+
+    .status {
+      color: #9b6736;
+      font-weight: bold;
+    }
+
+    .product-admin {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+    }
+
+    .product-admin button {
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: #674333;
+      color: white;
+    }
+
+    .product-admin .delete-btn {
+      background: #a33b32;
+    }
+
+    #adminPanel {
+      display: none;
+    }
+
+    #loginBox {
+      max-width: 430px;
+      margin: 100px auto;
+    }
+
+    #loginBox input {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      margin: 15px 0;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    #loginBox button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      background: #30231e;
+      color: white;
+      border-radius: 10px;
+    }
+
+    .new-order {
+      border: 2px solid #c69b6d;
+    }
+
+    @media(max-width:600px) {
+      .admin-form {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">KAZHE<span>.</span></a>
+  <span>پنل مدیریت کافه</span>
+</header>
+
+<!-- LOGIN -->
+
+<section class="admin-box" id="loginBox">
+
+  <h2>ورود مدیر</h2>
+
+  <input id="email" type="email"
+    placeholder="ایمیل مدیر">
+
+  <input id="password" type="password"
+    placeholder="رمز عبور">
+
+  <button id="loginButton">ورود به پنل</button>
+
+  <p id="loginError"></p>
+
+</section>
+
+<!-- ADMIN PANEL -->
+
+<main class="admin-container" id="adminPanel">
+
+  <div class="admin-heading">
+    <h1>داشبورد KAZHE ☕</h1>
+    <button id="logoutButton" class="submit-order">
+      خروج از حساب
+    </button>
+  </div>
+
+  <!-- ADD PRODUCT -->
+
+  <section class="admin-box">
+
+    <h2>افزودن محصول جدید</h2>
+
+    <form class="admin-form" id="productForm">
+
+      <input id="productName"
+        placeholder="نام محصول" required>
+
+      <input id="productPrice"
+        type="number" min="1"
+        placeholder="قیمت به تومان" required>
+
+      <select id="productCategory" required>
+        <option value="coffee">قهوه</option>
+        <option value="cold">نوشیدنی سرد</option>
+        <option value="cake">کیک و دسر</option>
+      </select>
+
+      <input id="productImage"
+        type="url" placeholder="لینک عکس محصول">
+
+      <input id="productDescription"
+        placeholder="توضیحات محصول">
+
+      <button type="submit">افزودن محصول +</button>
+
+    </form>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="admin-box">
+
+    <h2>مدیریت محصولات</h2>
+
+    <div id="adminProducts"></div>
+
+  </section>
+
+  <!-- ORDERS -->
+
+  <section class="admin-box">
+
+    <h2>سفارش‌های مشتریان</h2>
+
+    <div id="ordersList">
+      در انتظار دریافت سفارش...
+    </div>
+
+  </section>
+
+</main>
+
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>

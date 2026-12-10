@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Milk",
+      "price": 45,
+      "category": "Dairy",
+      "stock": 20,
+      "image": "https://placehold.co/300x200?text=Milk"
+    },
+    {
+      "id": "2",
+      "title": "Bread",
+      "price": 25,
+      "category": "Bakery",
+      "stock": 15,
+      "image": "https://placehold.co/300x200?text=Bread"
+    },
+    {
+      "id": "3",
+      "title": "Apple",
+      "price": 60,
+      "category": "Fruits",
+      "stock": 30,
+      "image": "https://placehold.co/300x200?text=Apple"
+    }
+  ],
+  "orders": []
+}

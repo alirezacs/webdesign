@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدیریت بیماران</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2 class="logo">✚ کلینیک من</h2>
+    <nav>
+      <a href="index.html">▦ داشبورد</a>
+      <a href="doctors.html">♙ پزشکان</a>
+      <a class="active" href="patients.html">♧ بیماران</a>
+      <a href="appointments.html">▣ نوبت‌دهی</a>
+    </nav>
+    <div class="sidebar-footer">سیستم مدیریت کلینیک</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>مدیریت بیماران</h1>
+        <p>ثبت و مدیریت پرونده بیماران</p>
+      </div>
+    </header>
+
+    <section class="form-card">
+      <h2 id="formTitle">ثبت بیمار جدید</h2>
+      <form id="patientForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>نام و نام خانوادگی</label>
+            <input id="name" required>
+          </div>
+          <div class="form-group">
+            <label>شماره تماس</label>
+            <input id="phone" type="tel" pattern="[0-9]{11}" maxlength="11" required>
+          </div>
+          <div class="form-group">
+            <label>سن</label>
+            <input id="age" type="number" min="0" max="120" required>
+          </div>
+          <div class="form-group">
+            <label>جنسیت</label>
+            <select id="gender" required>
+              <option value="">انتخاب کنید</option>
+              <option value="مرد">مرد</option>
+              <option value="زن">زن</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">ذخیره بیمار</button>
+          <button class="btn btn-danger" type="button" id="cancelEdit" hidden>لغو ویرایش</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>لیست بیماران</h2>
+        <input class="search-box" id="search" placeholder="جستجوی بیمار...">
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>نام بیمار</th>
+              <th>شماره تماس</th>
+              <th>سن</th>
+              <th>جنسیت</th>
+              <th>عملیات</th>
+            </tr>
+          </thead>
+          <tbody id="patientList"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/patients.js"></script>
+</body>
+</html>

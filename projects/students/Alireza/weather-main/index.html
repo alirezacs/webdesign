@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b35">
+    <title>SkyCast | Weather Forecast</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+   
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span>☀</span> SkyCast
+        </a>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" id="cityInput"
+                   placeholder="Search for a city...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <button class="unit-btn" id="unitBtn">°C / °F</button>
+    </header>
+
+    <main>
+
+        <div class="welcome">
+            <div>
+                <p class="small-text">WEATHER DASHBOARD</p>
+                <h1>Discover the weather.</h1>
+                <p class="subtitle">Real-time weather and forecasts around the world.</p>
+            </div>
+            <div class="date" id="todayDate"></div>
+        </div>
+
+        <section class="weather-grid">
+
+            <div class="main-weather card">
+                <div class="location">
+                    <span>📍</span>
+                    <span id="cityName">Tehran</span>
+                    <span id="country"></span>
+                </div>
+
+                <div class="current-weather">
+                    <div>
+                        <h2 id="temperature">--°</h2>
+                        <p id="description">Loading weather...</p>
+                        <p class="feels">Feels like <span id="feelsLike">--°</span></p>
+                    </div>
+
+                    <div class="weather-icon" id="weatherIcon">🌤️</div>
+                </div>
+
+                <div class="weather-details">
+                    <div>
+                        <span>🌡️</span>
+                        <p>Min / Max</p>
+                        <h3 id="minMax">-- / --</h3>
+                    </div>
+
+                    <div>
+                        <span>💧</span>
+                        <p>Humidity</p>
+                        <h3 id="humidity">--%</h3>
+                    </div>
+
+                    <div>
+                        <span>💨</span>
+                        <p>Wind</p>
+                        <h3 id="wind">-- km/h</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="side-weather card">
+                <h3>Today's Highlights</h3>
+
+                <div class="highlight-grid">
+                    <div class="highlight">
+                        <span>🌡️</span>
+                        <p>Pressure</p>
+                        <h2 id="pressure">-- hPa</h2>
+                    </div>
+
+                    <div class="highlight">
+                        <span>👁️</span>
+                        <p>Visibility</p>
+                        <h2 id="visibility">-- km</h2>
+                    </div>
+
+                    <div class="highlight">
+                        <span>☁️</span>
+                        <p>Cloudiness</p>
+                        <h2 id="clouds">--%</h2>
+                    </div>
+
+                    <div class="highlight">
+                        <span>🌅</span>
+                        <p>Sunrise</p>
+                        <h2 id="sunrise">--:--</h2>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="card forecast-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Hourly Forecast</h2>
+                    <p>Weather throughout the day</p>
+                </div>
+            </div>
+
+            <div class="hourly-list" id="hourlyForecast">
+                <p>Loading forecast...</p>
+            </div>
+        </section>
+
+        <section class="card forecast-section">
+            <div class="section-heading">
+                <div>
+                    <h2>5-Day Forecast</h2>
+                    <p>Plan your upcoming days</p>
+                </div>
+            </div>
+
+            <div class="daily-list" id="dailyForecast">
+                <p>Loading forecast...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkyCast. Made for weather lovers.</p>
+        <p>Weather data powered by OpenWeather.</p>
+    </footer>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="JS/script.js"></script>
+
+</body>
+<script src="JS/script.js"></script>
+</html>

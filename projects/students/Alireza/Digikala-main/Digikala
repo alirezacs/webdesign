@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فروشگاه اینترنتی دیجی‌کالا</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f1f2f4;
+    color: #3f4064;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.top-banner {
+    background: #ef4056;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+.header-main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ef4056;
+    white-space: nowrap;
+}
+
+.search {
+    flex: 1;
+    background: #f0f0f1;
+    border-radius: 8px;
+    padding: 13px;
+    display: flex;
+    gap: 10px;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.search button {
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    background: transparent;
+}
+
+.login {
+    border: 1px solid #ddd;
+    padding: 10px 16px;
+    border-radius: 8px;
+    white-space: nowrap;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.cart {
+    font-size: 23px;
+    cursor: pointer;
+}
+
+nav {
+    border-top: 1px solid #eee;
+    padding: 12px 25px;
+    display: flex;
+    gap: 25px;
+    max-width: 1400px;
+    margin: auto;
+    font-size: 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #ef4056;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 15px;
+    background: white;
+    padding: 25px 10px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.category {
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.category img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    margin: auto auto 8px;
+}
+
+.slider {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    background: #ef4056;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 45%;
+    border: none;
+    background: white;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.prev { right: 15px; }
+.next { left: 15px; }
+
+.dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 7px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: white;
+}
+
+.amazing {
+    background: #ef4056;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.section-title {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.product {
+    background: white;
+    color: #3f4064;
+    border-radius: 10px;
+    padding: 15px;
+    cursor: pointer;
+    transition: .2s;
+    min-width: 0;
+}
+
+.product:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #0001;
+}
+
+.product img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product h3 {
+    font-size: 12px;
+    height: 40px;
+    line-height: 1.8;
+    overflow: hidden;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.discount {
+    background: #ef4056;
+    color: white;
+    padding: 4px 7px;
+    border-radius: 15px;
+    font-size: 11px;
+}
+
+.normal-section {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.banners {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.banners img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+footer {
+    background: white;
+    padding: 45px 30px;
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+}
+
+.footer-content {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+footer h3 {
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #777;
+    line-height: 3;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 25px;
+    font-size: 12px;
+    color: #999;
+}
+
+#cart-count {
+    color: #ef4056;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+@media(max-width:900px) {
+    .categories {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .slider {
+        height: 220px;
+    }
+}
+
+@media(max-width:600px) {
+    .header-main {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .search {
+        order: 3;
+        flex-basis: 100%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .categories {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+    }
+
+    .category img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .slider {
+        height: 150px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product img {
+        height: 120px;
+    }
+
+    .banners {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-banner">
+    ارسال رایگان برای سفارش‌های منتخب | پیشنهادهای ویژه خرید
+</div>
+
+<header>
+    <div class="header-main">
+
+        <div class="logo">digikala</div>
+
+        <div class="search">
+            <button onclick="searchProducts()">🔍</button>
+            <input id="searchInput" type="text"
+            placeholder="جستجو در میان هزاران محصول..."
+            oninput="searchProducts()">
+        </div>
+
+        <button class="login">ورود | ثبت‌نام</button>
+
+        <div class="cart" onclick="showCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="#">☰ دسته‌بندی کالاها</a>
+        <a href="#">شگفت‌انگیزها</a>
+        <a href="#">سوپرمارکت</a>
+        <a href="#">طلای دیجیتال</a>
+        <a href="#">پرفروش‌ترین‌ها</a>
+        <a href="#">تخفیف‌ها و پیشنهادها</a>
+        <a href="#">سوالی دارید؟</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="categories">
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Phone">
+            موبایل
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Laptop">
+            لپ‌تاپ
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Fashion">
+            مد و پوشاک
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Beauty">
+            زیبایی
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Home">
+            خانه
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Watch">
+            ساعت
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Sport">
+            ورزش
+        </div>
+
+        <div class="category">
+            <img src="https://placehold.co/100x100/f5f5f5/444?text=Gift">
+            کارت هدیه
+        </div>
+
+    </section>
+
+    <section class="slider">
+
+        <div class="slide active">
+            <img src="https://placehold.co/1400x300/ef4056/ffffff?text=Special+Offers">
+        </div>
+
+        <div class="slide">
+            <img src="https://placehold.co/1400x300/283593/ffffff?text=Digital+Products">
+        </div>
+
+        <div class="slide">
+            <img src="https://placehold.co/1400x300/00897b/ffffff?text=Shopping+Festival">
+        </div>
+
+        <button class="slider-btn prev" onclick="changeSlide(-1)">❯</button>
+        <button class="slider-btn next" onclick="changeSlide(1)">❮</button>
+
+        <div class="dots">
+            <span class="dot active" onclick="goSlide(0)"></span>
+            <span class="dot" onclick="goSlide(1)"></span>
+            <span class="dot" onclick="goSlide(2)"></span>
+        </div>
+
+    </section>
+
+    <section class="amazing">
+
+        <h2 class="section-title">🔥 پیشنهاد شگفت‌انگیز</h2>
+
+        <div class="products" id="amazingProducts"></div>
+
+    </section>
+
+    <section class="banners">
+        <img src="https://placehold.co/700x220/ffe0e5/ef4056?text=Special+Offer">
+        <img src="https://placehold.co/700x220/e0f2f1/00897b?text=New+Products">
+    </section>
+
+    <section class="normal-section">
+
+        <h2 class="section-title">محبوب‌ترین محصولات</h2>
+
+        <div class="products" id="normalProducts"></div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>با دیجی‌کالا</h3>
+            <p>درباره ما</p>
+            <p>تماس با ما</p>
+            <p>فرصت‌های شغلی</p>
+        </div>
+
+        <div>
+            <h3>خدمات مشتریان</h3>
+            <p>پاسخ به پرسش‌های متداول</p>
+            <p>رویه بازگرداندن کالا</p>
+            <p>شرایط استفاده</p>
+        </div>
+
+        <div>
+            <h3>راهنمای خرید</h3>
+            <p>نحوه ثبت سفارش</p>
+            <p>شیوه‌های پرداخت</p>
+            <p>روش‌های ارسال</p>
+        </div>
+
+        <div>
+            <h3>همراه ما باشید</h3>
+            <p>اینستاگرام</p>
+            <p>تلگرام</p>
+            <p>شبکه‌های اجتماعی</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        تمامی حقوق این قالب متعلق به صاحب وب‌سایت است.
+    </div>
+
+</footer>
+
+<script>
+
+const products = [
+    {
+        name: "گوشی موبایل سامسونگ",
+        price: "۱۸,۵۰۰,۰۰۰",
+        image: "https://placehold.co/300x300/ffffff/444?text=Samsung",
+        discount: "۱۵٪"
+    },
+    {
+        name: "هدفون بلوتوثی",
+        price: "۲,۴۵۰,۰۰۰",
+        image: "https://placehold.co/300x300/ffffff/444?text=Headphone",
+        discount: "۲۰٪"
+    },
+    {
+        name: "ساعت هوشمند",
+        price: "۳,۲۰۰,۰۰۰",
+        image: "https://placehold.co/300x300/ffffff/444?text=Smart+Watch",
+        discount: "۱۰٪"
+    },
+    {
+        name: "لپ‌تاپ مدل جدید",
+        price: "۴۵,۰۰۰,۰۰۰",
+        image: "https://placehold.co/300x300/ffffff/444?text=Laptop",
+        discount: "۱۲٪"
+    },
+    {
+        name: "اسپیکر بلوتوثی",
+        price: "۱,۸۰۰,۰۰۰",
+        image: "https://placehold.co/300x300/ffffff/444?text=Speaker",
+        discount: "۱۸٪"
+    }
+];
+
+let cart = 0;
+
+function renderProducts(containerId, items) {
+
+    const container = document.getElementById(containerId);
+
+    container.innerHTML = "";
+
+    items.forEach((product, index) => {
+
+        container.innerHTML += `
+            <div class="product">
+
+                <img src="${product.image}" alt="${product.name}">
+
+                <h3>${product.name}</h3>
+
+                <span class="discount">${product.discount}</span>
+
+                <div class="price">
+                    ${product.price} تومان
+                </div>
+
+                <button onclick="addToCart(event)"
+                style="margin-top:15px;background:#ef4056;color:white;
+                border:0;padding:9px;border-radius:7px;cursor:pointer;">
+                    افزودن به سبد خرید
+                </button>
+
+            </div>
+        `;
+
+    });
+
+}
+
+renderProducts("amazingProducts", products);
+renderProducts("normalProducts", [...products].reverse());
+
+function addToCart(event) {
+
+    event.stopPropagation();
+
+    cart++;
+
+    document.getElementById("cart-count").innerText = cart;
+
+    alert("محصول به سبد خرید اضافه شد!");
+
+}
+
+function showCart() {
+    alert("تعداد محصولات سبد خرید: " + cart);
+}
+
+function searchProducts() {
+
+    const value = document.getElementById("searchInput")
+        .value.trim().toLowerCase();
+
+    const filtered = products.filter(product =>
+        product.name.toLowerCase().includes(value)
+    );
+
+    renderProducts("normalProducts", filtered);
+
+}
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
+
+function showSlide(index) {
+
+    slides.forEach(slide => slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    currentSlide = (index + slides.length) % slides.length;
+
+    slides[currentSlide].classList.add("active");
+    dots[currentSlide].classList.add("active");
+
+}
+
+function changeSlide(direction) {
+    showSlide(currentSlide + direction);
+}
+
+function goSlide(index) {
+    showSlide(index);
+}
+
+setInterval(() => {
+    changeSlide(1);
+}, 5000);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فروشگاه اینترنتی دیجی‌کالا</title>
+
+<link rel="stylesheet" href="Styles/style.css">
+</head>
+
+<body>
+
+<div class="top-banner">
+    ارسال رایگان برای سفارش‌های منتخب | پیشنهادهای ویژه خرید
+</div>
+
+<header>
+    <div class="header-main">
+
+        <div class="logo">digikala</div>
+
+        <div class="search">
+            <button onclick="searchProducts()">🔍</button>
+            <input id="searchInput" type="text"
+            placeholder="جستجو در میان هزاران محصول..."
+            oninput="searchProducts()">
+        </div>
+
+        <button class="login">ورود | ثبت‌نام</button>
+
+        <div class="cart" onclick="showCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="#">☰ دسته‌بندی کالاها</a>
+        <a href="#">شگفت‌انگیزها</a>
+        <a href="#">سوپرمارکت</a>
+        <a href="#">طلای دیجیتال</a>
+        <a href="#">پرفروش‌ترین‌ها</a>
+        <a href="#">تخفیف‌ها و پیشنهادها</a>
+        <a href="#">سوالی دارید؟</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="categories">
+
+        <div class="category">
+            <img src="images/Iphone 18.jpg">
+            موبایل
+        </div>
+
+        <div class="category">
+            <img src="images/laptop.jfif">
+            لپ‌تاپ
+        </div>
+
+        <div class="category">
+            <img src="images/clothes.jfif">
+            مد و پوشاک
+        </div>
+
+        <div class="category">
+            <img src="images/beauty">
+            زیبایی
+        </div>
+
+        <div class="category">
+            <img src="images/home.jfif">
+            خانه
+        </div>
+
+        <div class="category">
+            <img src="images/watch.jfif">
+            ساعت
+        </div>
+
+        <div class="category">
+            <img src="images/sport.jfif">
+            ورزش
+        </div>
+
+        <div class="category">
+            <img src="images/gift.png">
+            کارت هدیه
+        </div>
+
+    </section>
+
+    <section class="slider">
+
+        <div class="slide active">
+            <img src="images/slide 1.webp">
+        </div>
+
+        <div class="slide">
+            <img src="images/slide 2.jfif">
+        </div>
+
+        <div class="slide">
+            <img src="images/slide 3.jfif">
+        </div>
+
+        <button class="slider-btn prev" onclick="changeSlide(-1)"><</button>
+        <button class="slider-btn next" onclick="changeSlide(1)">></button>
+
+        <div class="dots">
+            <span class="dot active" onclick="goSlide(0)"></span>
+            <span class="dot" onclick="goSlide(1)"></span>
+            <span class="dot" onclick="goSlide(2)"></span>
+        </div>
+
+    </section>
+
+    <section class="amazing">
+
+        <h2 class="section-title">🔥 پیشنهاد شگفت‌انگیز</h2>
+
+        <div class="products" id="amazingProducts"></div>
+
+    </section>
+
+    <section class="banners">
+        <img src="https://placehold.co/700x220/ffe0e5/ef4056?text=Special+Offer">
+        <img src="https://placehold.co/700x220/e0f2f1/00897b?text=New+Products">
+    </section>
+
+    <section class="normal-section">
+
+        <h2 class="section-title">محبوب‌ترین محصولات</h2>
+
+        <div class="products" id="normalProducts"></div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>با دیجی‌کالا</h3>
+            <p>درباره ما</p>
+            <p>تماس با ما</p>
+            <p>فرصت‌های شغلی</p>
+        </div>
+
+        <div>
+            <h3>خدمات مشتریان</h3>
+            <p>پاسخ به پرسش‌های متداول</p>
+            <p>رویه بازگرداندن کالا</p>
+            <p>شرایط استفاده</p>
+        </div>
+
+        <div>
+            <h3>راهنمای خرید</h3>
+            <p>نحوه ثبت سفارش</p>
+            <p>شیوه‌های پرداخت</p>
+            <p>روش‌های ارسال</p>
+        </div>
+
+        <div>
+            <h3>همراه ما باشید</h3>
+            <p>اینستاگرام</p>
+            <p>تلگرام</p>
+            <p>شبکه‌های اجتماعی</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        تمامی حقوق این قالب متعلق به صاحب وب‌سایت است.
+    </div>
+
+</footer>
+
+
+
+</body>
+<script src="JS/script.js"></script>
+</html>

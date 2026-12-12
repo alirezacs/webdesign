@@ -1,0 +1,111 @@
+:root {
+  --bg: #e9eef3;
+  --card: #ffffff;
+  --ink: #14213d;
+  --muted: #6b7a90;
+  --accent: #0f8b8d;
+  --danger: #c8553d;
+  --line: #d5dde6;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 28px;
+  align-self: flex-start;
+  box-shadow: 0 8px 30px rgba(20, 33, 61, 0.1);
+  margin: auto;
+  height: 500px;
+}
+
+header h1 {
+  margin-bottom: 20px ;
+  text-align: center;
+  font-size: 3rem; }
+header p { color: var(--muted); margin: 4px 0 20px; }
+
+/* فرم */
+#task-form { display: flex; gap: 8px; }
+
+#task-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+}
+#task-input:focus { outline: none; border-color: var(--accent); }
+
+button { font: inherit; cursor: pointer; }
+
+#task-form button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0 18px;
+}
+#task-form button:hover { background: #0b6f71; }
+
+/* فیلترها */
+.filters { display: flex; gap: 8px; margin: 20px 0 12px; }
+
+.filter {
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 6px 14px;
+  color: var(--muted);
+}
+.filter.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+/* لیست */
+#task-list { 
+  max-height: 300px;
+  overflow-y: auto;
+  list-style: none; }
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.task input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.task span { flex: 1; word-break: break-word; }
+.task.done span { text-decoration: line-through; color: var(--muted); }
+
+.delete {
+  background: none;
+  border: none;
+  color: var(--danger);
+  font-size: 1.2rem;
+}
+
+#empty { text-align: center; color: var(--muted); padding: 24px 0; }

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Tasks</h1>
+    </header>
+
+    <!-- فرم افزودن کار جدید -->
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Write your new task..." autocomplete="off" required>
+      <button type="submit">Add+</button>
+    </form>
+
+    <!-- فیلترها -->
+    <nav class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Pending</button>
+      <button class="filter" data-filter="done">Complete</button>
+    </nav>
+
+    <!-- لیست کارها -->
+    <ul id="task-list"></ul>
+    <p id="empty" hidden>هنوز کاری اضافه نکرده‌ای.</p>
+  </main>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>

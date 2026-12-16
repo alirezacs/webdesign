@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فروشگاه اینترنتی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="top">
+      <h1>دی جی کالا</h1>
+      <input id="search" type="search" placeholder="جستجو در محصولات...">
+      <button onclick="showCart()" class="cart">
+        🛒 سبد خرید <span id="count">۰</span>
+      </button>
+    </div>
+
+    <nav>
+      <a href="#">دسته‌بندی کالاها</a>
+      <a href="#">شگفت‌انگیزها</a>
+      <a href="#">پرفروش‌ترین‌ها</a>
+      <a href="#">تخفیف‌ها</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h2>خرید آسان، سریع و مطمئن</h2>
+      <p>محصولات مورد علاقه‌ات را پیدا کن!</p>
+      <a href="#products">مشاهده محصولات</a>
+    </section>
+
+    <section class="section">
+      <h2>پیشنهادهای ویژه</h2>
+      <div id="products" class="products">
+        در حال دریافت محصولات...
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>پرفروش‌ترین محصولات</h2>
+      <div id="best" class="products"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h2>دی جی کالا</h2>
+      <p>خرید آسان و مطمئن، فقط با چند کلیک!</p>
+      <p>همیشه در کنار شما برای یک خرید بهتر.</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>راهنمای خرید</h3>
+      <a href="#">نحوه ثبت سفارش</a>
+      <a href="#">روش‌های پرداخت</a>
+      <a href="#">رویه ارسال سفارش</a>
+      <a href="#">پیگیری سفارش</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>خدمات مشتریان</h3>
+      <a href="#">پاسخ به پرسش‌های متداول</a>
+      <a href="#">شرایط بازگشت کالا</a>
+      <a href="#">حریم خصوصی</a>
+      <a href="#">قوانین و مقررات</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>ارتباط با ما</h3>
+      <p>📞 تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+      <p>✉️ ایمیل: info@example.com</p>
+      <p>📍 تهران، ایران</p>
+    </div>
+  </div>
+
+  <div class="footer-social">
+    <span>ما را در شبکه‌های اجتماعی دنبال کنید:</span>
+    <div>
+      <a href="#">Instagram</a>
+      <a href="#">Telegram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="footer-trust">
+    <div>🛡️ پرداخت امن</div>
+    <div>🚚 ارسال سریع</div>
+    <div>🎧 پشتیبانی مشتریان</div>
+    <div>↩️ ضمانت بازگشت کالا</div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© تمامی حقوق این فروشگاه محفوظ است.</p>
+    <p>طراحی‌شده با ❤️ برای یک خرید بهتر</p>
+  </div>
+
+</footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal()">✖</button>
+      <h2>سبد خرید</h2>
+      <div id="cart-items"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "ads": [
+    {
+      "id": "offer-1",
+      "productName": "Education pricing",
+      "title": "Education pricing",
+      "category": "Mac",
+      "description": "Explore special pricing for students and educators.",
+      "price": "Special pricing",
+      "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=900",
+      "buttonText": "Learn more"
+    },
+    {
+      "id": "offer-2",
+      "productName": "Trade in your device",
+      "title": "Trade in your device",
+      "category": "iPhone",
+      "description": "See how trade-in credit can help you upgrade.",
+      "price": "Trade-in offer",
+      "imageUrl": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=900",
+      "buttonText": "Explore"
+    },
+    {
+      "id": "1",
+      "productName": "iPhone 16 Pro",
+      "title": "Built for Apple Intelligence.",
+      "description": "A powerful camera system and beautiful titanium design.",
+      "price": "$999",
+      "imageUrl": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=900",
+      "category": "iPhone",
+      "buttonText": "Learn more"
+    },
+    {
+      "id": "2",
+      "productName": "iPhone 16",
+      "title": "Hello, new possibilities.",
+      "description": "A colorful design with an advanced camera system.",
+      "price": "$799",
+      "imageUrl": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=900",
+      "category": "iPhone",
+      "buttonText": "Buy now"
+    },
+    {
+      "id": "3",
+      "productName": "MacBook Air",
+      "title": "Lightness takes flight.",
+      "description": "Thin, light and powerful laptop for everyday work.",
+      "price": "$999",
+      "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=900",
+      "category": "Mac",
+      "buttonText": "Explore"
+    },
+    {
+      "id": "4",
+      "productName": "MacBook Pro",
+      "title": "A powerhouse for pros.",
+      "description": "Powerful performance for creative professionals.",
+      "price": "$1599",
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900",
+      "category": "Mac",
+      "buttonText": "Learn more"
+    },
+    {
+      "id": "5",
+      "productName": "iPad Pro",
+      "title": "Thinpossible.",
+      "description": "A powerful tablet with a stunning display.",
+      "price": "$999",
+      "imageUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=900",
+      "category": "iPad",
+      "buttonText": "Explore"
+    },
+    {
+      "id": "6",
+      "productName": "iPad Air",
+      "title": "Fresh air for your ideas.",
+      "description": "A versatile tablet for creativity and entertainment.",
+      "price": "$599",
+      "imageUrl": "https://images.unsplash.com/photo-1589739900243-4b52cd9dd8df?w=900",
+      "category": "iPad",
+      "buttonText": "Buy now"
+    },
+    {
+      "id": "7",
+      "productName": "Apple Watch",
+      "title": "A healthier day. Every day.",
+      "description": "Health, fitness and connection on your wrist.",
+      "price": "$399",
+      "imageUrl": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=900",
+      "category": "Watch",
+      "buttonText": "Discover"
+    },
+    {
+      "id": "8",
+      "productName": "Apple Watch Ultra",
+      "title": "Adventure awaits.",
+      "description": "A rugged watch designed for outdoor adventures.",
+      "price": "$799",
+      "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900",
+      "category": "Watch",
+      "buttonText": "Explore"
+    },
+    {
+      "id": "9",
+      "productName": "AirPods Pro",
+      "title": "Sound that surrounds you.",
+      "description": "Immersive audio and comfortable wireless listening.",
+      "price": "$249",
+      "imageUrl": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=900",
+      "category": "Audio",
+      "buttonText": "Learn more"
+    },
+    {
+      "id": "10",
+      "productName": "AirPods Max",
+      "title": "A beautiful sound experience.",
+      "description": "Rich, detailed sound with an over-ear design.",
+      "price": "$549",
+      "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=900",
+      "category": "Audio",
+      "buttonText": "Explore"
+    }
+  ]
+}

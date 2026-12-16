@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A clean Apple-inspired storefront practice project." />
+  <title>Apple — Think Different</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="app.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Home"><span class="brand-mark">●</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#store">Store</a><a href="#mac">Mac</a><a href="#ipad">iPad</a>
+      <a href="#iphone">iPhone</a><a href="#watch">Watch</a><a href="#airpods">AirPods</a>
+      <a href="#offers">Offers</a>
+    </nav>
+    <button class="icon-button" aria-label="Search"><svg viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.8" />
+        <path d="m16 16 5 5" />
+      </svg></button>
+    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="notice">
+      Get up to $180–$650 in credit toward iPhone 16 Pro when you trade in.
+      <a href="#iphone">See how it works ›</a>
+    </section>
+
+    <section class="hero hero-dark" id="iphone">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW</p>
+        <h1>iPhone 16 Pro</h1>
+        <p class="subtitle">Hello, Apple Intelligence.</p>
+        <div class="actions"><a class="button button-blue" href="#offers">Learn more</a><a class="button button-outline"
+            href="#offers">Buy</a></div>
+        <p class="footnote">Built for Apple Intelligence. Available in select languages.</p>
+      </div>
+      <div class="phone-art" aria-label="Abstract smartphone illustration">
+        <div class="phone-frame">
+          <div class="camera-island"></div>
+          <div class="screen-glow"></div>
+          <div class="screen-orb"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero hero-light" id="mac">
+      <div class="hero-copy">
+        <h2>MacBook Air</h2>
+        <p class="subtitle">Sky blue. Sky high performance.</p>
+        <div class="actions"><a class="button button-blue" href="#offers">Learn more</a><a class="button button-outline"
+            href="#offers">Buy</a></div>
+      </div>
+      <div class="laptop-art">
+        <div class="laptop-screen">
+          <div class="wallpaper"></div>
+        </div>
+        <div class="laptop-base"></div>
+      </div>
+    </section>
+
+    <section class="tiles">
+      <article class="tile tile-watch" id="watch">
+        <div class="tile-copy">
+          <h2>Apple Watch</h2>
+          <p>Thinstant classic.</p>
+          <div class="actions"><a class="button button-blue" href="#offers">Learn more</a><a
+              class="button button-outline" href="#offers">Buy</a></div>
+        </div>
+        <div class="watch-art">
+          <div class="watch-band">
+            <div class="watch-face">10:09</div>
+          </div>
+        </div>
+      </article>
+      <article class="tile tile-ipad" id="ipad">
+        <div class="tile-copy">
+          <h2>iPad Air</h2>
+          <p>Now supercharged by M3.</p>
+          <div class="actions"><a class="button button-blue" href="#offers">Learn more</a><a
+              class="button button-outline" href="#offers">Buy</a></div>
+        </div>
+        <div class="tablet-art">
+          <div class="tablet-screen"></div>
+        </div>
+      </article>
+      <article class="tile tile-airpods" id="airpods">
+        <div class="tile-copy">
+          <h2>AirPods 4</h2>
+          <p>Iconic. Now supersonic.</p>
+          <div class="actions"><a class="button button-blue" href="#offers">Learn more</a><a
+              class="button button-outline" href="#offers">Buy</a></div>
+        </div>
+        <div class="pods-art"><i></i><i></i></div>
+      </article>
+      <article class="tile tile-store" id="store">
+        <div class="tile-copy">
+          <h2>Apple Store</h2>
+          <p>Great ways to buy the products you love.</p>
+          <div class="actions"><a class="button button-blue" href="#offers">Shop now</a></div>
+        </div>
+        <div class="gift-art">✦</div>
+      </article>
+    </section>
+
+    <section class="offers-section" id="offers">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">COMMUNITY MARKETPLACE</p>
+          <h2>Featured offers</h2>
+        </div>
+        <p class="section-note">Offers are loaded from your local <code>db.json</code> file.</p>
+      </div>
+      <div id="adsStatus" class="ads-status" aria-live="polite">Loading offers…</div>
+      <div id="adsGrid" class="ads-grid"></div>
+      <form id="adForm" class="ad-form">
+        <h3>Add an offer</h3>
+        <div class="form-grid">
+          <label>Offer title<input name="title" maxlength="70" required placeholder="e.g. Student discount" /></label>
+          <label>Category<select name="category">
+              <option>iPhone</option>
+              <option>Mac</option>
+              <option>iPad</option>
+              <option>Accessories</option>
+              <option>Other</option>
+            </select></label>
+          <label class="wide">Description<input name="description" maxlength="180" required
+              placeholder="Write a short description" /></label>
+        </div>
+        <button class="button button-blue" type="submit">Publish offer</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+
+    <div class="footer-top">
+        <p>
+            Explore our products and discover something amazing.
+        </p>
+    </div>
+
+    <div class="footer-columns">
+
+        <div class="footer-column">
+            <h3>Shop & Buy</h3>
+            <a href="#">Shop All Products</a>
+            <a href="#">iPhone</a>
+            <a href="#">Mac</a>
+            <a href="#">iPad</a>
+            <a href="#">Apple Watch</a>
+            <a href="#">AirPods</a>
+            <a href="#">Accessories</a>
+            <a href="#">Gift Cards</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Products</h3>
+            <a href="#">iPhone 16 Pro</a>
+            <a href="#">iPhone 16</a>
+            <a href="#">MacBook Air</a>
+            <a href="#">MacBook Pro</a>
+            <a href="#">iPad Pro</a>
+            <a href="#">iPad Air</a>
+            <a href="#">Apple Watch Ultra</a>
+            <a href="#">AirPods Pro</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Account</h3>
+            <a href="#">Manage Your Account</a>
+            <a href="#">Apple ID</a>
+            <a href="#">Your Orders</a>
+            <a href="#">Shopping Cart</a>
+            <a href="#">Favorites</a>
+            <a href="#">Account Settings</a>
+
+            <h3>Entertainment</h3>
+            <a href="#">Apple Music</a>
+            <a href="#">Apple TV+</a>
+            <a href="#">Apple Arcade</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Support</h3>
+            <a href="#">Contact Us</a>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Shipping Information</a>
+            <a href="#">Returns & Refunds</a>
+            <a href="#">Warranty</a>
+            <a href="#">Repair Services</a>
+            <a href="#">Product Manuals</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>About Us</h3>
+            <a href="#">Our Story</a>
+            <a href="#">Careers</a>
+            <a href="#">Newsroom</a>
+            <a href="#">Our Values</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms of Use</a>
+
+            <h3>Follow Us</h3>
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+            <a href="#">X (Twitter)</a>
+        </div>
+
+    </div>
+
+    <div class="footer-shopping">
+        More ways to shop: Explore our products and offers.
+    </div>
+
+    <div class="footer-bottom">
+
+        <div class="footer-logo">
+            <span></span> Apple Style
+        </div>
+
+        <p>Copyright © 2026 Apple Style. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <span>|</span>
+            <a href="#">Terms of Use</a>
+            <span>|</span>
+            <a href="#">Legal</a>
+            <span>|</span>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+</footer>
+</body>
+
+</html>

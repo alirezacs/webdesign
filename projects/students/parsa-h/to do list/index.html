@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت متن‌ها</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="logo">✍️ دفتر من</div>
+      <p>متن‌هایت را بنویس، ذخیره کن و مدیریت کن.</p>
+    </header>
+
+    <main>
+      <section class="add-box">
+        <h2>افزودن متن جدید</h2>
+
+        <textarea
+          id="textInput"
+          placeholder="متن مورد نظرت را اینجا بنویس..."
+        ></textarea>
+
+        <button id="addBtn">＋ افزودن متن</button>
+      </section>
+
+      <section class="list-box">
+        <div class="list-header">
+          <h2>متن‌های من</h2>
+          <span id="counter">۰ متن</span>
+        </div>
+
+        <div id="textList"></div>
+
+        <div id="emptyMessage">
+          <span>📝</span>
+          <p>هنوز متنی اضافه نکرده‌ای!</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      ساخته شده برای مدیریت آسان متن‌های شما ❤️
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
